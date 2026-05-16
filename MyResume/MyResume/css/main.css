@@ -1,0 +1,79 @@
+body
+{
+   font-family: "Cause", cursive;
+}
+
+.abot{
+    font-size: 18px;
+    font-weight: 300;
+    color: gray;
+    margin-bottom: 24px;
+}
+
+.avatar{
+    width: 210px;
+    height: 210px;
+    margin-bottom: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 10px 10px 30px 0px black;
+}
+
+@media screen and (max-width: 768px) {
+    .container{
+        padding: 48px;
+    }
+}
+
+.buttom{
+    text-transform: uppercase;
+    background-color: black;
+    color: white;
+    padding: 12px 20px ;
+    text-decoration: none;
+}
+
+.container{
+    background-image: linear-gradient(to right, rgba(255,255,255,1), rgba(255,255,255,0.7)), url(https://i.pinimg.com/736x/0b/13/0e/0b130e6dfa550f8ad255375e4ff0f0d3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom right;
+    
+    min-height: 100vh;
+    padding: 128px;
+
+}
+
+.contean{
+    max-width: 500px;
+}
+
+.contact-icon{
+    margin-right: 14px;
+    width: 16px;
+}
+
+.contact-itam{
+    margin: 4px;
+}
+.job{
+    font-size: 16px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+.name{
+    font-size: 48px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.contact{
+    margin-bottom: 48px;
+}
+
+@media screen and (max-width:768px) {
+    .name{
+        font-size: 36px;
+    }
+}
